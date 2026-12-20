@@ -1,4 +1,3 @@
-
 export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(200).send("Foci Tippmester működik.");
@@ -11,6 +10,7 @@ export default async function handler(req, res) {
   }
 
   const message = req.body?.message;
+
   if (!message?.chat?.id) {
     return res.status(200).send("OK");
   }
